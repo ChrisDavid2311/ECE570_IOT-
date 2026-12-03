@@ -15,4 +15,5 @@ The ESP8266 used to control the system is attached to:
 - a button to turn the whole system on/off
 
 Each feeding session is also uploaded to a database in the cloud and can be viewed on a dashboard.
+All the database & dashboard are hosted using our own website on Hostinger
 Linked the database value to Gemini via PHP, created a analyze button to initiate a Gemini AI analysis based on the past 20 feeding events alone.
